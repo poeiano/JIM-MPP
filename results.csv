@@ -1,0 +1,2 @@
+name,n,threshold,attribute_name,similarity_method,testacc,testauc,tespre,bestauc
+bace,64,0.5,fingerprint,pearson,0,0,0,0
